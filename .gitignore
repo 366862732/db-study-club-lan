@@ -32,6 +32,8 @@ dist-ssr
 
 # custom
 data/
+node/
+.openidea/
 *.db
 *.db-wal
 *.db-shm
@@ -39,8 +41,5 @@ data/
 *.backup-*.db
 seed_roster.json
 班级名单模板.csv
-node/node-v26.15.0-win-x64
+.DS_Store
 Thumbs.db
-node/
-.openidea/
-24
