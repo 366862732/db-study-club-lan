@@ -41,3 +41,6 @@ seed_roster.json
 班级名单模板.csv
 node/node-v26.15.0-win-x64
 Thumbs.db
+node/
+.openidea/
+24
